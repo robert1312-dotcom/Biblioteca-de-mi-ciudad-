@@ -1,0 +1,10 @@
+# Activar el motor de reescritura
+RewriteEngine On
+
+# Redirigir a index.php si el archivo o directorio no existe
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
+
+# Establecer codificación UTF-8
+AddDefaultCharset UTF-8
